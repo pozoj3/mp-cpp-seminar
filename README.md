@@ -2,7 +2,7 @@
 
 **Petar Grubić, 2026., PMF Matematika, Zagreb**
 
-Ovaj repozitorij sadrži mnoge male primjere i zadatke vezane uz metaprogramiranje u C++-u kroz razne standarde. Ovo nije jedan veliki program ili neka smislena aplikacija, nego samo primjeri kroz koje sam vježbao ovo gradivo. Gotovo svi zadatci imaju i testove te neko kratko objašnjenje, koje nije baš dovoljno da se shvati o čemu se točno radi. Zato [ovdje](https://mp-seminar.fly.dev) i na početnoj stranici repozitorija možete naći poveznicu na web stranicu ovog seminara koja detaljno prolazi kroz većinu tipova zadataka koji se nalaze ovdje, a površno prolazi kroz neke manje bitne primjere i kroz druge programske jezike. Također, ovdje se nalazi i prezentacija koja prati primarno web stranicu, ali i ovaj kod.
+Ovaj repozitorij sadrži mnoge male primjere i zadatke vezane uz metaprogramiranje u C++-u kroz razne standarde. Ovo nije jedan veliki program ili neka smislena aplikacija, nego samo primjeri kroz koje sam vježbao ovo gradivo. Gotovo svi zadatci imaju i testove te neko kratko objašnjenje, koje nije baš dovoljno da se shvati o čemu se točno radi. Zato [ovdje](https://mp-seminar.fly.dev) i na početnoj stranici repozitorija možete naći poveznicu na web stranicu ovog seminara koja detaljno prolazi kroz većinu tipova zadataka koji se nalaze ovdje, a površno prolazi kroz neke manje bitne primjere i kroz druge programske jezike. Također, ovdje se nalazi i [prezentacija](prezentacija.pdf) koja prati primarno web stranicu, ali i ovaj kod.
 
 Dalje slijede informacije o strukturi ovog repozitorija i upute za kompiliranje i pokretanje koda.
 
